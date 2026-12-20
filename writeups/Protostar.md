@@ -40,7 +40,7 @@ b'you have correctly modified the variable\n'
 b'FLAG{placeholder_stack2}\n'
 ```
 ## 3
-Just like stack0, but I just need to calculate the address of the function, so Iturnedd off ASLR:
+Just like stack0, but I just need to calculate the address of the function, so I turnedd off ASLR:
 ```py
 pwndbg> i fun win
 All functions matching regular expression "win":
